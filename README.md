@@ -83,7 +83,4 @@ pip install pandas numpy matplotlib seaborn openpyxl
 
 """
 
-with open("/content/README.md", "w", encoding="utf-8") as f:
-    f.write(readme_content)
 
-print("[✔] ¡Archivo README.md generado con éxito en /content/README.md!")
