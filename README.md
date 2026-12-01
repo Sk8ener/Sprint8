@@ -1,6 +1,6 @@
 # 📊 Proyecto de Analítica de Datos & Optimización Salarial y de Rutas (Sprint 8)
 
-¡Bienvenido a este repositorio! Este proyecto presenta una solución integral de análisis de datos corporativos (ficticios/reales) que abarca desde la extracción y curación de datos hasta la integración multivariable con reglas de negocio dinámicas y algoritmos de optimización aplicados.
+¡Bienvenido a este repositorio! Este proyecto presenta una solución integral de análisis de datos corporativos (ficticios) que abarca desde la extracción y curación de datos hasta la integración multivariable con reglas de negocio dinámicas y algoritmos de optimización aplicados.
 
 El proyecto se divide en tres niveles progresivos diseñados con buenas prácticas de ingeniería de software y ciencia de datos.
 
